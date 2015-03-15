@@ -35,15 +35,15 @@ end
 
 > NOTE: You can rename the folder to whatever you like, but be consistent through all your project
 
-> NOTE: This is the base requirement. If you have an already working game made with LOVE then you can also use that. If you use some library that gives you some other functions you can adapt material-love to work with it.
+> NOTE: This is the base requirement. If you have an already working game, made with LOVE, then you can also use that. If you use some library, that gives you some other functions, you can adapt material-love to work with it.
 
 ## What should I read first?
 
-You can begin almost everywhere, each page tells you if you need to know something else before you continue so start wherever you like.
+You can begin almost everywhere, each page tells you if you need to know something else before you continue, so start wherever you like.
 
 Check the features you may want to use in your project. Sometimes you don't need all of them, so you may prefer not to include all the libraries in this repository.
 
-You can direct to any page using the links of the tables of content at the right, which lists all the pages in this wiki.
+You can go to any page using the links of the tables of content at the right, which lists all the pages in this wiki.
 
 ## License
 
