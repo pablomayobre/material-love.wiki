@@ -1,6 +1,10 @@
 # Welcome to the Material-Love wiki!
 
-Material-Love is a set of Libraries to use some of the features described in the [Material-Design spec][1] in your [LÖVE][2] projects.
+![Logo Material - Love](https://github.com/Positive07/material-love/blob/master/images/logo.png)
+
+Material-Love is a set of libraries to use some of the features described in the Google [Material-Design spec][1], in your [LÖVE][2] projects.
+
+![Animation of Material - Love working](https://github.com/Positive07/material-love/blob/master/images/master.gif)
 
 Material-Love takes the overhead of generating some of the fancy effects described in those docs, like shadows, paper and ripples. It also facilitates the access to some other stuff like the Roboto Fonts, the color palettes, and even provides an icon font with 670 icons you can use in your project!
 
@@ -14,9 +18,9 @@ It is **NOT** a UI library nor is it intended to be, if you want you can use it 
 
 ## What is required?
 
-If you want to use this set of libs be sure that you have some knowledge on [LÖVE][2] and [Lua][7].
+If you want to use this libs be sure that you have some knowledge on [LÖVE][2] and [Lua][7].
 
-You need to have LÖVE installed and (at least) a basic project set up with the **`material-love`** folder in it and the `main.lua`
+You need to have LÖVE installed and a basic project set up with the **`material-love`** folder in it and the `main.lua` file with this basic code:
 
 ```lua
 love.load = function ()
@@ -31,13 +35,13 @@ end
 
 > NOTE: You can rename the folder to whatever you like, but be consistent through all your project
 
-> NOTE: This is the base requirement, if you have an already working game made with LOVE then you can also use that, if you use some library that gives you some other functions you may adapt material-love to work with it.
+> NOTE: This is the base requirement. If you have an already working game made with LOVE then you can also use that. If you use some library that gives you some other functions you can adapt material-love to work with it.
 
 ## What should I read first?
 
 You can begin almost everywhere, each page tells you if you need to know something else before you continue so start wherever you like.
 
-Check the features you may want to use in your project, sometimes you dont need all of them.
+Check the features you may want to use in your project. Sometimes you don't need all of them, so you may prefer not to include all the libraries in this repository.
 
 You can direct to any page using the links of the tables of content at the right, which lists all the pages in this wiki.
 
