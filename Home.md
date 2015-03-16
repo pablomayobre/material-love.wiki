@@ -33,11 +33,11 @@ love.draw = function ()
 end
 ```
 
-> NOTE: You can rename the folder to whatever you like, but be consistent through all your project
+> **NOTE:** You can rename the folder to whatever you like, but be consistent through all your project
 
 |
 
-> NOTE: This is the base requirement. If you have an already working game, made with LOVE, then you can also use that. If you use some library, that gives you some other functions, you can adapt material-love to work with it.
+> **NOTE:** This is the base requirement. If you have an already working game, made with LOVE, then you can also use that. If you use some library, that gives you some other functions, you can adapt material-love to work with it.
 
 ## What should I read first?
 
