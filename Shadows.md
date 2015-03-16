@@ -2,11 +2,13 @@
 
 Shadows are an important part of Material-Design. They give depth to object and make them feel part of our world.
 
-Computing shadows is kinda expensive on the hardware, that is why instead of using a shader I went for 9 patch, 9 patch is the technique used in older Android devices (pre L) to render the shadows (more info in the Nine Patch page).
+![Shadow image](https://github.com/Positive07/material-love/blob/master/images/shadows.png)
+
+Computing shadows is kinda expensive on the hardware, that is why instead of using a shader I went for 9 patch. 9 patch is the technique used in older Android devices (pre L) to render the shadows (more info in the Nine Patch page).
 
 ## How do I use shadows?
 
-Just require the `shadow.lua` file into your project which return a shadow patch
+Just require the `shadow.lua` file into your project which returns a shadow patch
 
 ```lua
 local shadow = require "material-love.assets.shadow"
@@ -34,6 +36,8 @@ nine.draw(shadow,x,y,w,h,center,false,depth)
 Shadows in Material Design increase their sizes to tell that an object is on top of others, this is called z-depth.
 
 In order to simulate this effect we provide 5 images that you can use with the shadow patch using the image argument in nine.draw.
+
+![Z-Depth images](https://github.com/Positive07/material-love/blob/master/images/depths.png)
 
 You are limited to this images, you CAN'T use floating points to get an intermediate image, they are presets and they are integers, from 1 to 5.
 
