@@ -33,6 +33,8 @@ love.draw = function ()
 end
 ```
 
+You can delete the `images` folder since those images are just for documentation or Demos.
+
 > **Note:** You can rename the folder to whatever you like, but be consistent through all your project
 
 |
