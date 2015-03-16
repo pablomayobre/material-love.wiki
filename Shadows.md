@@ -76,4 +76,16 @@ Shadows are just 2D box drop-shadows they can't do custom shapes.
 
 You could somewhat trick the eye by drawing the object on top with a higher width/height (as I do with rounded corners rectangles).
 
-But you couldn't use that with circles, for example, because it would look wrong (for that check FAB instead). 
+But you couldn't use that with circles, for example, because it would look wrong (for that check FAB instead).
+
+##Files
+
+This files are required in order to use shadows in your project, be sure to have them all
+
+* assets/shadow.lua
+* assets/shadow-1.png
+* assets/shadow-2.png
+* assets/shadow-3.png
+* assets/shadow-4.png
+* assets/shadow-5.png
+* nine.lua 
