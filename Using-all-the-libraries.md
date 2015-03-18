@@ -79,7 +79,7 @@ Use it as you would do with `roundrect`
 
 ```lua
 love.load = function ()
-    m = require "material-love
+    m = require "material-love"
     p = m.roundrect(x,y,w,h,xr,yr,precission,{true,true,true,true})
 end
 
