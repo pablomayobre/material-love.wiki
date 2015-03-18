@@ -22,15 +22,22 @@ If you are using all the libraries, using shadow in your project is super easy, 
 
 If you just want shadows, you must follow the following guide:
 
-First you need to require the `shadow.lua` file into your project which returns a table with the shadow information
+First you need to require the `shadow.lua` file into your project, this returns a function that expects the path to the assets folder, this function returns a table with the shadow information.
+
+```lua
+local f = require "material-love.libs.shadow"
+local shadow = f("material-love/assets")
+```
+
+You can do this in a single step:
 
 ```lua
 local shadow = require "material-love.libs.shadow" ("material-love/assets")
 ```
 
-Then you need to process this table with `nine.process` which returns the shadow patch object.
+Then you need to process this table with `nine.process`, which returns the shadow PatchObject.
 
-In order to do this you first nide to require `nine.lua`.
+In order to do this you first need to require `nine.lua`.
 
 ```lua
 local nine = require "material-love.libs.nine"
@@ -57,11 +64,30 @@ shadow:draw(x,y,w,h,center,pad,depth)
 * Number `depth` (defaults to `1`): Is the Z-Depth described above
 
 ##Shapes
-Shadows are just 2D box drop-shadows they can't do custom shapes.
+Shadows are just 2D box drop-shadows, they can't do custom shapes.
 
-You could somewhat trick the eye by drawing the object on top with a higher width/height (as I do with rounded corners rectangles).
+You could somewhat trick the eye by drawing the object on top with a higher width/height.
 
-But you couldn't use that with circles, for example, because it would look wrong (for that check FAB instead).
+For example to draw a rounded corner rectangle with 2 pixel radius and put shadows behind it you need to make the rounded rectangle 1 pixel bigger than the shadow box in each direction
+
+```lua
+local roundrect = require "material-love.libs.roundrect"
+
+x,y,w,h = 40, 40, 500, 200
+local polygon = roundrect(x, y, w, h, 2, 2)
+
+love.draw = function ()
+	shadow:draw(x - 1, y - 1, w - 2, h - 2, false, false, 3)
+	lg.polygon("fill", unpack(polygon))
+	lg.polygon("line", unpack(polygon))
+end
+```
+
+This works for rounded rectangles because they shape is still a box, other forms may be difficult to get right
+
+For example circles, they wouldn't look right, that is why we provide an special function for them, if you want that instead, check the FAB library which is designed to provide circles with drop-shadows.
+
+For any other shape (not rectangles nor circles) you will need to find other method.
 
 ##Files
 
