@@ -1,7 +1,7 @@
 #Icons
-Material-Design has a set on [Guidelines]() on how you should design your system icons, in order to standardize this icons. Google set up a repository with [Material-Design Icons]() which contains lots of icons.
+Material-Design has a set on [Guidelines](http://www.google.com/design/spec/style/icons.html#icons-system-icons) on how you should design your system icons, in order to standardize this icons. Google set up a repository with [Material-Design Icons](https://github.com/google/material-design-icons) which contains lots of icons.
 
-Using the icons in this repo, and thanks to [Icomoon][2], Material-Love provides access to 670 icons through the `icons.ttf` font which can be found in the `assets` folder.
+Using the icons in this repo, and thanks to [Icomoon][1], Material-Love provides access to 670 icons through the `icons.ttf` font which can be found in the `assets` folder.
 
 But in order to use them you need to know which UTF-8 character corresponds to each glyph. To make it easier to use this font, Material-love provides a table where each key is a glyph's name and the values are the UTF-8 characters.
 
@@ -32,13 +32,13 @@ We also provide a special library to draw icons called `drawicons.lua` for more 
 
 ## Available icons
 
-Since manually checking is tedious, There is a list of available icons [here][1].
+Since manually checking is tedious, There is a list of available icons [here](https://github.com/Positive07/material-love/wiki/Available-Icons).
 
 ## Regenerating the icons
 
-The icon font is generated using [Icomoon][2], which outputs a `.ttf` file and a `style.css` file.
+The icon font is generated using [Icomoon][1], which outputs a `.ttf` file and a `style.css` file.
 
-To generate the lua file you can use [this script]().
+To generate the lua file you can use [this script](https://gist.github.com/Positive07/79cee2ae97bbcc8dc760).
 
 > **Note:** I manually changed some of the names in the `icon.lua` file, so if you regenerate the font the table of Available Icons wont apply anymore.
 
@@ -50,5 +50,4 @@ You can find my `selection.json` [here](https://gist.github.com/Positive07/3ea2b
 
 The only file needed for this lib to work is `libs/icons.lua` but it is rather pointless without the font `assets/icons.ttf`
 
-[1]:
-[2]:https://www.icomoon.com/app/
+[1]:https://www.icomoon.com/app/
