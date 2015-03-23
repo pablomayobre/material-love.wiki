@@ -36,7 +36,7 @@ drawicons (icon, x,y, rotation, color, active, invert)
 
 To use this library you need the following files:
 
-* libs/drawicons.lua
-* libs/icons.lua
-* libs/colors.lua
-* assets/icons.ttf
+* `libs/drawicons.lua`
+* `libs/icons.lua`
+* `libs/colors.lua`
+* `assets/icons.ttf`
