@@ -93,12 +93,12 @@ For any other shape (not rectangles nor circles) you will need to find other met
 
 This files are required in order to use shadows in your project, be sure to have them all
 
-* libs/shadow.lua
-* libs/nine.lua 
-* assets/shadow-1.png
-* assets/shadow-2.png
-* assets/shadow-3.png
-* assets/shadow-4.png
-* assets/shadow-5.png
+* `libs/shadow.lua`
+* `libs/nine.lua`
+* `assets/shadow-1.png`
+* `assets/shadow-2.png`
+* `assets/shadow-3.png`
+* `assets/shadow-4.png`
+* `assets/shadow-5.png`
 
 [1]:https://github.com/Positive07/material-love/wiki/Material-Love#Shadows
