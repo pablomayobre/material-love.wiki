@@ -66,6 +66,6 @@ You can find my `selection.json` [here](https://gist.github.com/Positive07/3ea2b
 
 ## Files
 
-The only file needed for this lib to work is `libs/icons.lua` but it is rather pointless without the font `assets/icons.ttf` and the `libs/drawicons.lua` library.
+The only file needed for this lib to work is `libs/icons.lua` but it is rather pointless without the font `assets/icons.ttf` and you most likely will like to use `libs/drawicons.lua` library.
 
 [1]:https://www.icomoon.com/app/
