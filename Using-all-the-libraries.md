@@ -5,7 +5,7 @@ If after reading through all the features this library provides you have come he
 Using this library as a set instead of as separated libraries is way easier. You just need to require `material-love` inside `love.load` (it needs access to the LÖVE modules)
 
 ```lua
-local m 
+local m
 
 love.load = function ()
     m = require "material-love"
@@ -62,6 +62,7 @@ You can create Ripple objects through the `m.ripple` table with the appropriate 
 m.ripple.box(x,y,w,h,r,g,b,a,tim)
 m.ripple.circle(x,y,ra,r,g,b,a,tim)
 m.ripple.custom(f,fr,r,g,b,a,tim)
+m.ripple.stencil(x,y,w,h)
 ```
 Also if for some reason you dont want to use the objects methods you can:
 * Update them through the `m.ripple.update` function
@@ -106,10 +107,10 @@ For more info check the Roboto page
 
 Icons and DrawIcons are merged into a single table, called `m.icons` with just two functions:
 
-* `m.icons.get` which acts as `icons`
+* `m.icons.get` which acts as `icons.get`
+* `m.icons.list` which acts as `icons.list`
+* `m.icons.names` which acts as `icons.names`
 * `m.icons.draw` which acts as `drawicon`
-
-For access to the icon table we provide `m.icons.table` which is a deep-copy of the icons table without the metatable.
 
 Check the pages for DrawIcons and Icons for more info on these functions.
 
@@ -119,13 +120,44 @@ The Nine Patch library can be found on the `m.nine` table. Using it is the same 
 
 ```lua
 local PatchImage = love.graphics.newImage("material-love/images/ninepatch.png")
+
 m.nine.convert(PatchImage,"ninepatch",true)
+
 local PatchTable = love.filesystem.load("ninepatch.lua")()()
+
 PatchObject = m.nine.process(PatchTable)
-m.nine.draw(PatchObject,x,y,w,h,center,pad,image)
+
+m.nine.draw(PatchObject,x,y,w,h,pad,image)
 ```
 
 For more info on these functions check the Nine Patch page which explains them in detail
+
+### Image Transition
+
+The smooth image transition that can be found on the `image` library can be found through `m.image` with both the `new` and `draw` functions.
+
+* `m.image.new` Creates a new object, with the image object which provides `draw` and `update` methods so it is easier to use it.
+* `m.image.draw` Handles just the `draw` part, so you have to provide the elapsed time.
+
+For more info on these functions and the methods of the image object check the Image Transition page.
+
+### Loading Spinners
+
+Loading spinners which can normally be found on the `spinner` library are inside `m.spinner`
+
+```lua
+local spin = m.spinner.new(radius,width,speed)
+
+love.update = function (dt)
+    spin:update(dt)
+end
+
+love.draw = function ()
+    spin:draw(x,y)
+end
+```
+
+For more info on creating spinners and their method go to the Loading Spinners page
 
 ## That is it!
 
