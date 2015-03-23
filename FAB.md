@@ -44,9 +44,9 @@ FAB doesnt take care of the icon by itself, read the documentation for Icons and
 
 This files are required in order to use the FAB lib in your project, be sure to have them all
 
-* libs/fab.lua
-* assets/fab-1.png
-* assets/fab-2.png
-* assets/fab-3.png
-* assets/fab-4.png
-* assets/fab-5.png
+* `libs/fab.lua`
+* `assets/fab-1.png`
+* `assets/fab-2.png`
+* `assets/fab-3.png`
+* `assets/fab-4.png`
+* `assets/fab-5.png`
