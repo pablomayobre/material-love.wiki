@@ -94,7 +94,7 @@ For more info check the RoundedRectangle page.
 
 ### Roboto
 
-The Roboto fonts are accessible through the `m.roboto` table, though you can also use it as a function as you the normal `roboto` table
+The Roboto fonts are accessible through the `m.roboto` table, though you can also use it as a function as with the normal `roboto` table
 
 ```lua
 love.graphics.setFont(m.roboto "body2")
@@ -105,7 +105,7 @@ For more info check the Roboto page
 
 ### Icons & DrawIcons
 
-Icons and DrawIcons are merged into a single table, called `m.icons` with just two functions:
+Icons and DrawIcons are merged into a single table, called `m.icons` with this four functions:
 
 * `m.icons.get` which acts as `icons.get`
 * `m.icons.list` which acts as `icons.list`
@@ -147,19 +147,21 @@ Loading spinners which can normally be found on the `spinner` library are inside
 
 ```lua
 local spin = m.spinner.new(radius,width,speed)
+local ospin = m.spinner.new(oradius,owidth,ospeed)
 
 love.update = function (dt)
     spin:update(dt)
+    m.spinner.update(ospin,dt)
 end
 
 love.draw = function ()
     spin:draw(x,y)
+    m.spinner.draw(ospin,ox,oy)
 end
 ```
 
-For more info on creating spinners and their method go to the Loading Spinners page
+For more info on spinners and their method go to the Loading Spinners page
 
 ## That is it!
 
 I hope this can be useful to you, if you have doubts dont doubt to ask me, you can use the Issue Tracker (check the Guidelines), the LÖVE forums (which I check periodically) and you can send me a mail (you can find my e-mail here)
-
