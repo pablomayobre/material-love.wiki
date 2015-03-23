@@ -45,5 +45,5 @@ The `x`, `y`, `rotation`, `sx` and `sy` arguments are the same as the previous f
 
 ## Files
 
-The only file needed is libs/image.lua
+The only file needed is `libs/image.lua`
 
