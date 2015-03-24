@@ -49,13 +49,29 @@ Check the features you may want to use in your project. Sometimes you don't need
 
 You can go to any page using the links of the tables of content at the right, which lists all the pages in this wiki.
 
+## Contributing
+
+Check the [CONTRIBUTING.md][14] file for a Guide on how to contribute to this project.
+
+It tells you how to format your Issues and Pull Request so that is easier for me to help you.
+
+You may also ask simple questions in the [LÖVE forums][15]!
+
+## Credits
+
+I must give credit to Robin ([gvx][8]) for the [`roundrect.lua`][13] library which I used as a base for my own `roundrect.lua`
+
+Also thanks to [Mrmaxmeier][11] for [fixing some issues][12] in the `nine.convert` function and the [`image.lua` file][16].
+
 ## License
 
-This set of libraries is Licensed under [MIT License][9]
+This set of libraries is Licensed under **[MIT License][9]**
 
 Copyright(c) 2015 Pablo Ariel Mayobre (Positive07)
 
-I must give credit to Robin ([gvx][8]) for the `roundrect.lua` library which I used as a base for my own `roundrect.lua`
+The Material Design Icon font is Licensed under **[SIL Open Font License 1.1][17]** (The License file can be found [here][19])
+
+Some of the icons are designed by Google and are under Copyright **[CC-BY][18]**
 
 [1]:https://www.google.com/design/spec/
 [2]:https://www.love2d.org
@@ -66,3 +82,13 @@ I must give credit to Robin ([gvx][8]) for the `roundrect.lua` library which I u
 [7]:http://www.lua.org/pil
 [8]:https://www.github.com/gvx
 [9]:https://www.github.com/Positive07/material-love/tree/master/LICENSE
+[10]:https://www.github.com/Positive07/material-love/wiki
+[11]:https://www.github.com/Mrmaxmeier
+[12]:https://www.github.com/Positive07/material-love/pull/3
+[13]:https://gist.github.com/gvx/9072860
+[14]:https://www.github.com/Positive07/material-love/tree/master/CONTRIBUTING.md
+[15]:https://www.love2d.org/forums/
+[16]:https://github.com/Positive07/material-love/blob/d119314500b36b9d965199f065d64008b38884da/libs/image.lua
+[17]:https://github.com/Templarian/MaterialDesign/blob/master/license.txt
+[18]:https://github.com/google/material-design-icons/blob/master/LICENSE
+[19]:https://github.com/Positive07/material-love/blob/master/assets/icons.license.txt
