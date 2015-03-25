@@ -1,6 +1,6 @@
 #Roboto
 
-The Roboto font has been part of Android for years now, and [Material-Design](http://www.google.com/design/spec/style/typography.html) comes with a new version of Roboto, which comes in different variations.
+The Roboto font has been part of Android for years now, and [Material-Design](http://www.google.com/design/spec/style/typography.html) comes with a new version of Roboto, which has different variations.
 
 Material-Design specifies which variation, size and lineheight should be used for each type of text (Titles, Captions, Body, etc.)
 
@@ -8,8 +8,9 @@ The Roboto library handles all this stuff for you in order to make use of this f
 
 ## Usage
 
-You first need to require the `roboto.lua` file, which returns a function that expects just one argument, the path to the asset folder, and returns the `roboto` module, in one call:
+You first need to require the `roboto.lua` file, which returns a function that expects just one argument, the path to the asset folder, and returns the `roboto` module.
 
+In one call:
 ```lua
 love.load = function ()
     roboto = require "material-love.libs.roboto" ("material-love/assets")
