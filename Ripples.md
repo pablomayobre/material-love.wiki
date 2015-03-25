@@ -55,7 +55,7 @@ local custom = ripple.custom(fn, fr, time)
 
 ### The fourth type
 
-This is COMPLETELY different so will be described in the Stencil section.
+This is COMPLETELY different so will be described in the [Stencil section](https://github.com/Positive07/material-love/wiki/Ripples#stencils).
 
 ## Starting Ripples
 
