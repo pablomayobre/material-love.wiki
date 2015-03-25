@@ -33,7 +33,7 @@ love.draw = function ()
     love.graphics.polygon ("fill", unpack(roundedpolygon))
     love.graphics.polygon ("line", unpack(roundedpolygon))
 end
-
+```
 ## Files
 
 The only needed file is `libs/roundrect.lua`
