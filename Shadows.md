@@ -4,7 +4,7 @@ Shadows are an important part of Material-Design. They give depth to object and 
 
 ![Shadow image](https://github.com/Positive07/material-love/blob/master/images/shadows.png)
 
-Computing shadows is kinda expensive on the hardware, that is why instead of using a shader I went for 9 patch. 9 patch is the technique used in older Android devices (pre L) to render the shadows (more info in the Nine Patch page).
+Computing shadows is kinda expensive on the hardware, that is why instead of using a shader I went for 9 patch. 9 patch is the technique used in older Android devices (pre L) to render the shadows (more info in the [Nine Patch page](https://github.com/Positive07/material-love/wiki/Nine-Patch)).
 
 ## Z-Depth
 
@@ -83,9 +83,9 @@ love.draw = function ()
 end
 ```
 
-This works for rounded rectangles because they shape is still a box, other forms may be difficult to get right
+This works for rounded rectangles because their shape is still a box, other forms may be difficult to get right
 
-For example circles, they wouldn't look right, that is why we provide an special function for them, if you want that instead, check the FAB library which is designed to provide circles with drop-shadows.
+For example circles, they wouldn't look right, that is why we provide an special function for them, if you want that instead, check the [FAB library](https://github.com/Positive07/material-love/wiki/FAB) which is designed to provide circles with drop-shadows.
 
 For any other shape (not rectangles nor circles) you will need to find other method.
 
