@@ -77,7 +77,7 @@ The second one takes a color `name` as argument and returns all the available va
 
 ## Gamma correction
 
-The colors are not gamma corrected (sRGB) by default, if you are gonna work in the sRGB color space, then remember to call `love.math.gammaToLinear` with the value returned by `color`
+If you are gonna work on the linear color space,then remember to call `love.math.gammaToLinear` with the value returned by `color`
 
 ```lua
 love.graphics.setColor(love.math.gammaToLinear{color "red"})
