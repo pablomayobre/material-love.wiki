@@ -1,6 +1,6 @@
 # Drawicons
 
-The Drawicons library takes the overhead of the drawing icons.
+The Drawicons library takes the overhead of drawing icons.
 
 To draw icons you would need to load the font and then correctly position the characters in the spot you want, `drawicons.lua` does all this for you plus it makes rotation really simple.
 
@@ -8,8 +8,8 @@ To draw icons you would need to load the font and then correctly position the ch
 
 When you require `drawicons` in your project, it gives you a function you need to call with three arguments:
 * `path`: The path to the asset folder (Where the `icon.ttf` font can be found)
-* `icons`: This is the table returned when you require the Icons library
-* `color`: This is the table returned when you require the Colors library
+* `icons`: This is the table returned when you require the [Icons library](https://github.com/Positive07/material-love/wiki/Icons)
+* `color`: This is the table returned when you require the [Colors library](https://github.com/Positive07/material-love/wiki/Colors)
 
 This function returns the `drawicons` module
 
