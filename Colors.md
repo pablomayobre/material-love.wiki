@@ -1,6 +1,6 @@
 # Colors
 
-Choosing the right colors is the key for a good design. That is why Material-Design has standardized a color palette, yet this palette is HUGE! and you can use any two colors in your project.
+Choosing the right colors is the key for a good design. That is why Material-Design has standardized [a color palette](http://www.google.com/design/spec/style/color.html#), yet this palette is HUGE! and you can use any two colors in your project.
 
 To make your life easier Material-Love gives you an easy tool to pick colors by their name.
 
