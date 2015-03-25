@@ -43,6 +43,8 @@ You can delete the `images` folder since those images are just for documentation
 
 ## What should I read first?
 
+I recommend you take a look at the [Material Design spec](http://www.google.com/design/spec/material-design/introduction.html) before reading this, this will help you get an idea of what you need to create a Material Designed app.
+
 You can begin almost everywhere, each page tells you if you need to know something else before you continue, so start wherever you like.
 
 Check the features you may want to use in your project. Sometimes you don't need all of them, so you may prefer not to include all the libraries in this repository.
