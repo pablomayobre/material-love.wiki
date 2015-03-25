@@ -10,7 +10,7 @@ Since shadows are rather expensive on the hardware, the libraries provide preset
 
 ## What does the FAB lib do?
 
-Well the FAB lib is intended to create those circles with shadows. It has 5 levels of Z-Depth (just like shadows):
+Well the FAB lib is intended to create those circles with shadows. It has 5 levels of Z-Depth (just like the [Shadow library](https://github.com/Positive07/material-love/wiki/Shadows)):
 
 ![Z-Depth images](https://github.com/Positive07/material-love/blob/master/images/depths.png)
 
@@ -28,7 +28,7 @@ The API is the same as with circles, except that it doesn't require the first pa
 fab(x,y,radius,depth)
 ```
 
-Here `depth` is the Z-Depth, that as said before should be a value from 1 to 5 (Floating point values are not valid).
+Here `depth` is the Z-Depth, that, as said before, should be a value from 1 to 5 (Floating point values are not valid).
 
 If the `radius` value is `nil` it will default to `28` which is the default for a FAB button, if it is `"mini"` then it will be `20`.
 
@@ -38,7 +38,7 @@ The color used to draw the FAB button is the one set with `love.graphics.setColo
 
 ## Icons
 
-FAB doesnt take care of the icon by itself, read the documentation for Icons and DrawIcons in order to know how to get an icon on top of your FAB Button.
+FAB doesnt take care of the icon by itself, read the documentation for [Icons](https://github.com/Positive07/material-love/wiki/Icons) and [DrawIcons](https://github.com/Positive07/material-love/wiki/Drawicons) in order to know how to get an icon on top of your FAB Button.
 
 ## Files
 
