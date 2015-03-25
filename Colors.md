@@ -28,7 +28,7 @@ The color `variation` should be a number or string indicating the variation `500
 
 ## Monochrome
 
-You will find that `"white"` and `"black"` colors dont support color `variations`, instead you should use `color.mono` which handles just this two colours.
+You will find that `"white"` and `"black"` colors dont support color `variations` in `color.main`, instead you should use `color.mono` which handles just this two colours.
 
 `color.mono` also expects a color `name` (limited to `"white"` and `"black"`) and a color `variation` that should be one of the following
 
@@ -63,7 +63,9 @@ This is based on [this part](http://www.google.com/design/spec/style/typography.
 
 ## Background colors
 
-The background colors for the light and dark color schemes are `grey:50` and `blue-grey:800` respectively, and you can easily access this colors using the `color.background` function, it expects just one argument, `"light"` or `"dark"`.
+The background colors for the light and dark color schemes are `grey:50` and `blue-grey:800` respectively, and you can easily access this colors using the `color.background` function.
+
+It expects just one argument, `"light"` or `"dark"`.
 
 ## Listing colors and their variations
 
