@@ -12,7 +12,7 @@ Require `roundrect.lua` into your project
 roundrect = require "material-love.libs.roundrect"
 ```
 
-Create a new roundrect
+Create a new `roundrect`
 
 ```lua
 roundedpolygon = roundrect (x,y,w,h,xr,yr,pre,t)
@@ -24,7 +24,7 @@ roundedpolygon = roundrect (x,y,w,h,xr,yr,pre,t)
 * `pre`: The number of segments used to draw each corner (defaults to `xr + yr`)
 * `t`: This is a table with fours booleans, that tells the function which corners it should round (defaults to `{true, true, true, true}`)
 
-The value returned by roundrect is a table with all the points of a polygon.
+The value returned by `roundrect` is a table with all the points of a polygon.
 
 You should now draw it using `love.graphics.polygon`, to do this you need to unpack all the points with `unpack`
 
