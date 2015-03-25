@@ -109,7 +109,7 @@ patchobject:draw(x, y, w, h, pad, image)
 * `x`, `y`: The x and y coordinates of the content that will be inside the patch
 * `w`, `h`: The width and height of the content
 * `pad`: A boolean that tells whether the padding of the Patch should be taken into account (defaults to `false`)
-* `image`: The image used for the patch, some patches have more than one image, for example the shadow patch provided by Material-Love, which has 5.
+* `image`: The image used for the patch, some patches have more than one image, for example the [shadow patch](https://github.com/Positive07/material-love/wiki/Shadows) provided by Material-Love, which has 5.
 
 ## Files
 
