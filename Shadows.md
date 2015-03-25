@@ -18,10 +18,6 @@ Take into account that you are limited to this 5 levels, you CAN'T use a floatin
 
 ## How do I use shadows?
 
-If you are using all the libraries, using shadow in your project is super easy, you should check [this][1] instead.
-
-If you just want shadows, you must follow the following guide:
-
 First you need to require the `shadow.lua` file into your project, this returns a function that expects the path to the assets folder, this function returns a table with the shadow information.
 
 ```lua
@@ -100,5 +96,3 @@ This files are required in order to use shadows in your project, be sure to have
 * `assets/shadow-3.png`
 * `assets/shadow-4.png`
 * `assets/shadow-5.png`
-
-[1]:https://github.com/Positive07/material-love/wiki/Material-Love#Shadows
