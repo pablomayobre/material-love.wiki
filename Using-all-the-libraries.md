@@ -25,7 +25,7 @@ end
 ```
 The PatchObject is stored in `m.shadow.patch` for you to access it methods and properties.
 
-For more info on the parameters of the shadows check the Shadows page
+For more info on the parameters of the shadows check the [Shadows page](https://github.com/Positive07/material-love/wiki/Shadows)
 
 ### FAB
 
@@ -37,7 +37,7 @@ love.draw = function ()
     m.fab(x,y,r,depth)
 end
 ```
-For more info on the parameters and why you should set the color to your desired color first, check the FAB page
+For more info on the parameters and why you should set the color to your desired color first, check the [FAB page](https://github.com/Positive07/material-love/wiki/FAB)
 
 ### Colors
 
@@ -52,7 +52,7 @@ m.color.background ("dark")
 m.color.list ()
 ```
 
-For more info on each of this functions check the Colors page
+For more info on each of this functions check the [Colors page](https://github.com/Positive07/material-love/wiki/Colors)
 
 ### Ripples
 
@@ -62,7 +62,7 @@ You can create Ripple objects through the `m.ripple` table with the appropriate 
 m.ripple.box(x,y,w,h,r,g,b,a,tim)
 m.ripple.circle(x,y,ra,r,g,b,a,tim)
 m.ripple.custom(f,fr,r,g,b,a,tim)
-m.ripple.stencil(x,y,w,h)
+m.ripple.stencil(x,y,w,h,tim)
 ```
 Also if for some reason you dont want to use the objects methods you can:
 * Update them through the `m.ripple.update` function
@@ -70,7 +70,7 @@ Also if for some reason you dont want to use the objects methods you can:
 * Start a ripple on them through the `m.ripple.start` function
 * Fade the active ripple on them through the `m.ripple.fade` function
 
-For info on each of this functions check the Ripples page
+For info on each of this functions check the [Ripples page](https://github.com/Positive07/material-love/wiki/Ripples)
 
 ### Rounded - Rectangles
 
@@ -90,7 +90,7 @@ love.draw = function ()
 end
 ```
 
-For more info check the RoundedRectangle page.
+For more info check the [Rounded Rectangle page](https://github.com/Positive07/material-love/wiki/Rounded-Rectangles).
 
 ### Roboto
 
@@ -101,7 +101,7 @@ love.graphics.setFont(m.roboto "body2")
 love.graphics.setFont(m.roboto.title)
 ```
 
-For more info check the Roboto page
+For more info check the [Roboto page](https://github.com/Positive07/material-love/wiki/Roboto)
 
 ### Icons & DrawIcons
 
@@ -112,7 +112,9 @@ Icons and DrawIcons are merged into a single table, called `m.icons` with this f
 * `m.icons.names` which acts as `icons.names`
 * `m.icons.draw` which acts as `drawicon`
 
-Check the pages for DrawIcons and Icons for more info on these functions.
+Plus you can access the icon font through `m.icons.font`
+
+Check the pages for [DrawIcons](https://github.com/Positive07/material-love/wiki/Drawicons) and [Icons](https://github.com/Positive07/material-love/wiki/Icons) for more info on these functions.
 
 ### Nine Patch
 
@@ -130,7 +132,7 @@ PatchObject = m.nine.process(PatchTable)
 m.nine.draw(PatchObject,x,y,w,h,pad,image)
 ```
 
-For more info on these functions check the Nine Patch page which explains them in detail
+For more info on these functions check the [Nine Patch page](https://github.com/Positive07/material-love/wiki/Nine-Patch) which explains them in detail
 
 ### Image Transition
 
@@ -139,7 +141,7 @@ The smooth image transition that can be found on the `image` library can be foun
 * `m.image.new` Creates a new object, with the image object which provides `draw` and `update` methods so it is easier to use it.
 * `m.image.draw` Handles just the `draw` part, so you have to provide the elapsed time.
 
-For more info on these functions and the methods of the image object check the Image Transition page.
+For more info on these functions and the methods of the image object check the [Image Transition page](https://github.com/Positive07/material-love/wiki/Image-Transition).
 
 ### Loading Spinners
 
@@ -160,7 +162,7 @@ love.draw = function ()
 end
 ```
 
-For more info on spinners and their method go to the Loading Spinners page
+For more info on spinners and their method go to the [Loading Spinners page](https://github.com/Positive07/material-love/wiki/Loading-Spinners)
 
 ## That is it!
 
