@@ -75,6 +75,14 @@ The first one takes no arguments, and returns a table with the colors names as v
 
 The second one takes a color `name` as argument and returns all the available variations as values in a table (numbers as keys). This is useful because some colors dont have alternative colors (`A###`).
 
+## Gamma correction
+
+The colors are not gamma corrected (sRGB) by default, if you are gonna work in the sRGB color space, then remember to call `love.math.gammaToLinear` with the value returned by `color`
+
+```lua
+love.graphics.setColor(love.math.gammaToLinear{color "red"})
+```
+
 ## Files
 
 The only needed file is `libs/colors.lua`
