@@ -46,7 +46,7 @@ end
 
 ## Drawing icons
 
-We also provide a special library to draw icons called `drawicons.lua` for more info check DrawIcons
+We also provide a special library to draw icons called `drawicons.lua` for more info check [DrawIcons](https://github.com/Positive07/material-love/wiki/Drawicons)
 
 ## Available icons
 
