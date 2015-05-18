@@ -1,7 +1,7 @@
 # Image Transition
 The image transition is a beautiful effect in [Material-Design](http://www.google.com/design/spec/patterns/loading-images.html#loading-images-loading-images) used to make Images appear, it is similar to a fade-in but more complex and looks more realistic.
 
-
+![Image Transition](https://github.com/Positive07/material-love/blob/master/images/imagetransition.gif)
 
 > **Note:** This is not the exact color modification Google specifies, but a similar effect.
 
