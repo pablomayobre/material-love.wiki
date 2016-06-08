@@ -43,19 +43,18 @@ shadow = nine.process(shadow)
 That is it, now you can use shadows in your project using the following function:
 
 ```lua
-nine.draw(shadow,x,y,w,h,center,pad,depth)
+nine.draw(shadow,x,y,w,h,pad,depth)
 ```
 
 or it's equivalent method
 
 ```lua
-shadow:draw(x,y,w,h,center,pad,depth)
+shadow:draw(x,y,w,h,pad,depth)
 ```
 
 * PatchObject `shadow`: Is the shadow patch object generated before.
 * Numbers `x,y`: This are the `x` and `y` position of the box.
 * Numbers `w,h`: This two values are equal to the `width` and the `height`.
-* Boolean `center` (defaults to `false`): Whether or not the center (a white image) should be drawn.
 * Boolean `pad` (defaults to `false`): Whether padding should be taken into account (it's cero though, nothing will change).
 * Number `depth` (defaults to `1`): Is the Z-Depth described above
 
