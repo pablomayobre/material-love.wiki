@@ -77,11 +77,7 @@ The second one takes a color `name` as argument and returns all the available va
 
 ## Gamma correction
 
-If you are gonna work on the linear color space,then remember to call `love.math.gammaToLinear` with the value returned by `color`
-
-```lua
-love.graphics.setColor(love.math.gammaToLinear{color "red"})
-```
+Gamma correction is now performed internally
 
 ## Files
 
